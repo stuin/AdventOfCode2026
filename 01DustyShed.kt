@@ -15,6 +15,7 @@ fun main(args: Array<String>) {
 
     println(frequency[0].first * frequency[1].first * frequency[2].first)
 
+    //Part 2
     val frequency2 = frequency.reversed()
 
     println(frequency2[0])
